@@ -11,7 +11,7 @@ import {
 
 const BACKEND_URL = window.location.hostname === 'localhost' 
   ? 'http://localhost:3000' 
-  : 'https://cooolllaaabify.netlify.app/';
+  : ': 'https://collabify-backend-0xtg.onrender.com';';
 
 export default function App() {
   const [currentUser, setCurrentUser] = useState<User | null>(null);
