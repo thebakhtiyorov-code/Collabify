@@ -350,7 +350,7 @@ async function startServer() {
       jobTitle: jobInfo?.title || 'Unknown Job'
     };
 
-    // Side effect check: If accepted, set job's status to 'in_progress' and decline other proposals for the same job
+    // Side effect check
     if (status === 'accepted' && jobInfo) {
       const jobIdx = jobPosts.findIndex(j => j.id === jobInfo.id);
       if (jobIdx !== -1) {
